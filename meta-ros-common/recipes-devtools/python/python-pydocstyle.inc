@@ -14,4 +14,4 @@ PYPI_PACKAGE_EXT = "zip"
 
 inherit pypi
 
-BBCLASSEXTEND = "native"
+BBCLASSEXTEND = "native nativesdk"

@@ -20,4 +20,4 @@ RDEPENDS:${PN} += "${PYTHON_PN}-prettytable \
             ${PYTHON_PN}-pep8 \
             ${PYTHON_PN}-pyflakes"
 
-BBCLASSEXTEND = "native"
+BBCLASSEXTEND = "native nativesdk"

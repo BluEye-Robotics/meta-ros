@@ -31,7 +31,7 @@ do_install() {
     install ${WORKDIR}/cppcheck.sca.description ${D}${datadir}
 }
 
-BBCLASSEXTEND = "native"
+BBCLASSEXTEND = "native nativesdk"
 
 SRCREV = "f45cecc303d4bd7c0ec82e42d710deaccef8f3ee"
 ROS_BRANCH ?= "branch=main"
